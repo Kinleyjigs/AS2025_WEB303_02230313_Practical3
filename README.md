@@ -68,7 +68,7 @@ Below are screenshots demonstrating the running and testing of the system:
 
 1. Build and Start the Containers
 
-![alt text](<practical3_images/Screenshot 2025-09-08 at 12.16.58 AM.png>)
+![alt text](<practical3_images/Screenshot 2025-09-08 at 10.24.16 AM.png>)
 
 2. Verify with Consul
 - users-service and products-service registered and healthy.
