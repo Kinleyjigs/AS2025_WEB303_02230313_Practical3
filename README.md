@@ -2,7 +2,7 @@
 
 This project demonstrates a microservices architecture using Go, gRPC, and Docker Compose. It includes an API Gateway and two core services: Products Service and Users Service. The system is containerized for easy deployment and scalability.
 
-## Project Structure
+### Project Structure
 
 ```
 ├── api-gateway/           # API Gateway service
@@ -30,7 +30,7 @@ This project demonstrates a microservices architecture using Go, gRPC, and Docke
 └── practical3_images/     # Screenshots for running and testing
 ```
 
-## How to Run
+### How to Run
 
 1. **Clone the repository:**
    ```sh
@@ -44,7 +44,7 @@ This project demonstrates a microservices architecture using Go, gRPC, and Docke
 3. **Access the API Gateway:**
    The API Gateway will be available at `http://localhost:8080` (or the port specified in your `docker-compose.yml`).
 
-## Services Overview
+### Services Overview
 
 - **API Gateway:** Handles incoming HTTP requests and routes them to the appropriate microservice via gRPC.
 - **Products Service:** Manages product-related operations.
@@ -54,7 +54,7 @@ This project demonstrates a microservices architecture using Go, gRPC, and Docke
 
 Protobuf files are located in the `proto/` directory. Generated Go files are in `proto/gen/proto/`.
 
-## Testing & Usage
+### Testing & Usage
 
 You can test the endpoints using `curl`, Postman, or any HTTP client. Example:
 
@@ -62,7 +62,7 @@ You can test the endpoints using `curl`, Postman, or any HTTP client. Example:
 curl http://localhost:8080/api/purchases/user/38/product/1
 ```
 
-## Screenshots
+###c Screenshots
 
 Below are screenshots demonstrating the running and testing of the system:
 
