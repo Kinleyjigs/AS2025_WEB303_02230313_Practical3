@@ -62,7 +62,7 @@ You can test the endpoints using `curl`, Postman, or any HTTP client. Example:
 curl http://localhost:8080/api/purchases/user/38/product/1
 ```
 
-###c Screenshots
+### Screenshots
 
 Below are screenshots demonstrating the running and testing of the system:
 
